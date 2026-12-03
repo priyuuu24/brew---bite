@@ -1,0 +1,11 @@
+# Private configuration
+db.php
+
+# Local environment
+.env
+
+# Temporary files
+*.log
+.DS_Store
+admin/create_admin.php
+test_db.php
