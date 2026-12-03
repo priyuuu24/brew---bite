@@ -55,7 +55,7 @@ It also includes an admin dashboard to manage orders and menu items.
 3. Place the project folder inside `htdocs`.
 4. Start Apache and MySQL from XAMPP.
 5. Create a MySQL database named `brew_bite`.
-6. Import the required database tables and sample data.
+6. Open phpMyAdmin, select Import, and import `database/brew_bite_setup.sql`.
 7. Configure your local database connection in `db.php`.
 8. Open the project in your browser:
 
